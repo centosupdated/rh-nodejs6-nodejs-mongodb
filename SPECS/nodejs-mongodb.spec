@@ -7,7 +7,7 @@
 
 Name:          %{?scl_prefix}nodejs-%{npm_name}
 Version:       2.2.24
-Release:       1%{?dist}
+Release:       2%{?dist}
 Summary:       The official MongoDB driver for Node.js
 License:       ASL 2.0
 URL:           https://github.com/mongodb/node-mongodb-native
@@ -45,6 +45,9 @@ chmod 644 %{buildroot}%{nodejs_sitelib}/%{npm_name}/*.json
 %{nodejs_sitelib}/%{npm_name}
 
 %changelog
+* Mon May 28 2018 Zuzana Svetlikova <zsvetlik@redhat.com> - 2.2.24-2
+- Resolves: RHBZ#1543198, rebuild for multiarch
+
 * Thu Feb 16 2017 Zuzana Svetlikova <zsvetlik@redhat.com> - 2.2.24-1
 - Update
 - Add third party notices
